@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EBC By Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous"> 
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-off-white text-jet-black font-sans">
+
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="LOGO.png" alt="Logo" class="navbar-logo">
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutme.html">About Me</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+ 
+<section id="hero" class="pt-20 pb-12 md:pt-32 md:pb-16 bg-jet-black text-off-white">
+    <div class="container mx-auto px-4 text-center">
+        <img src="profile pic.png" alt="Elijah Cancino Profile Picture" class="hero-image mx-auto">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-4 leading-tight">
+            Hello, I'm Elijah Cancino
+        </h1>
+        <p class="text-xl md:text-2xl max-w-3xl mx-auto font-light">
+            I am a 3rd Year Multimedia Student from FEU Institute of Technology. My hobbies include traditional art, digital art, and graphic design which I eventually pursued for college. I look forward to working with you.
+        </p>
+        <a href="index.html" class="mt-8 inline-block px-8 py-3 bg-sun-yellow text-jet-black font-semibold rounded-lg shadow-xl hover:bg-yellow-500 transition duration-300 transform hover:scale-[1.02]">
+            Avail My Art Services
+        </a>
+    </div>
+</section>
+
+<section id="services" class="pt-12 pb-20 md:pt-16 md:pb-24">
+    <div class="container mx-auto px-4">
+        <h2 class="text-4xl md:text-5xl font-bold text-center mb-12">My Work</h2>
+        
+        <div class="grid gap-8 md:grid-cols-3">
+            
+            <div class="skill-container">
+                <h3 class="text-3xl font-bold mb-4 text-center">Traditional Art</h3>
+                <p class="text-gray-700 text-center mb-6">Hand-drawn pieces made with charcoal or graphite, Portrait paintings on Canvas, and more.</p>
+
+                <div id="carouselTradArt" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="LANA.jpg" class="d-block w-100" alt="Traditional Art Sample 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="TRAD_HEAD_SAMPLE.jpg" class="d-block w-100" alt="Traditional Art Sample 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="TRAD_HALF_SAMPLE.png" class="d-block w-100" alt="Traditional Art Sample 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="TRAD_4.jpg" class="d-block w-100" alt="Traditional Art Sample 4">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="TRAD_5.jpg" class="d-block w-100" alt="Traditional Art Sample 5">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselTradArt" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselTradArt" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="skill-container">
+                <h3 class="text-3xl font-bold mb-4 text-center">Digital Art</h3>
+                <p class="text-gray-700 text-center mb-6">High-Resolution Digital Artworks made in Adobe Photoshop.</p>
+                
+                <div id="carouselDigiArt" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="DIGI_HEAD_SAMPLE.png" class="d-block w-100" alt="Digital Art Sample 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="DIGI.jpg" class="d-block w-100" alt="Digital Art Sample 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="DIGI_HALF_SAMPLE.jpg" class="d-block w-100" alt="Digital Art Sample 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="DIGI_FULL_SAMPLE.png" class="d-block w-100" alt="Digital Art Sample 4">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="DIGI_5.png" class="d-block w-100" alt="Digital Art Sample 5">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselDigiArt" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselDigiArt" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="skill-container">
+                <h3 class="text-3xl font-bold mb-4 text-center">Graphic Design</h3>
+                <p class="text-gray-700 text-center mb-6">Graphic Design Services for film posters, branding, social media assets, and more.</p>
+
+                <div id="carouselGraphics" class="carousel slide carousel-fade" data-bs-ride="carousel">
+                    <div class="carousel-inner">
+                        <div class="carousel-item active">
+                            <img src="GD_FILM_SAMPLE.png" class="d-block w-100" alt="Graphic Design Sample 1">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="GRAPHICS_2.jpg" class="d-block w-100" alt="Graphic Design Sample 2">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="GD_CREATIVES_SAMPLE.png" class="d-block w-100" alt="Graphic Design Sample 3">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="GD_CREATIVES_SAMPLE.jpg" class="d-block w-100" alt="Graphic Design Sample 4">
+                        </div>
+                        <div class="carousel-item">
+                            <img src="GRAPHICS_5.jpeg" class="d-block w-100" alt="Graphic Design Sample 5">
+                        </div>
+                    </div>
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselGraphics" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Previous</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselGraphics" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Next</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+ 
+<footer class="bg-jet-black text-off-white py-10 mt-12">
+    <div class="container mx-auto px-4 text-center text-sm">
+        <p>&copy; <span id="year"></span> EBC By Design. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

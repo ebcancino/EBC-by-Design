@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EBC By Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-off-white text-jet-black font-sans">
+
+<body>
+<header>
+        <nav class="navbar">
+            <div class="logo">
+                <img src="LOGO.png" alt="Logo" class="navbar-logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="aboutme.html">About Me</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+ 
+    <section id="hero" class="pt-20 pb-12 md:pt-32 md:pb-16 bg-jet-black text-off-white" style="background-image: url('art.jpg');">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-5xl md:text-7xl font-extrabold mb-4 leading-tight">
+                Bring Your Ideas to Life
+            </h1>
+          
+            <a href="#services" class="mt-8 inline-block px-8 py-3 bg-sun-yellow text-jet-black font-semibold rounded-lg shadow-xl hover:bg-yellow-500 transition duration-300 transform hover:scale-[1.02]">
+                Avail My Art Services
+            </a>
+        </div>
+    </section>
+
+    <section id="services" class="pt-12 pb-20 md:pt-16 md:pb-24">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl md:text-5xl font-bold text-center mb-12">My Skillset</h2>
+            <div class="grid gap-8 md:grid-cols-3">
+            
+            <div class="card-item bg-off-white border border-jet-black/10 rounded-xl p-6 shadow-lg transition-all duration-500 hover:shadow-2xl hover:border-sun-yellow hover:-translate-y-1">
+                <div class="text-sun-yellow mb-4 text-5xl flex justify-center">
+                <img src="LANA.jpg" alt="Trad" class="card-img">
+                </div>
+                <h3 class="text-2xl font-semibold mb-3 text-center">Traditional Art</h3>
+                <p class="text-gray-700 text-center"> Hand-drawn pieces made with charcoal or graphite, Portrait paintings on Canvas, and more. </p>
+                <a href="traditional_art_avail.html" class="mt-4 block text-center text-sun-yellow hover:text-yellow-600 font-medium transition duration-300">Avail Now &rarr;</a>
+            </div>
+
+            <div class="card-item bg-off-white border border-jet-black/10 rounded-xl p-6 shadow-lg transition-all duration-500 hover:shadow-2xl hover:border-sun-yellow hover:-translate-y-1">
+                <div class="text-sun-yellow mb-4 text-5xl flex justify-center">
+                <img src="DIGI.jpg" alt="Digi" class="card-img">
+                </div>
+                <h3 class="text-2xl font-semibold mb-3 text-center">Digital Art</h3>
+                <p class="text-gray-700 text-center"> High-Resolution Digital Artworks made in Adobe Photoshop </p>
+                <a href="digital_art_avail.html" class="mt-4 block text-center text-sun-yellow hover:text-yellow-600 font-medium transition duration-300">Avail Now &rarr;</a>
+            </div>
+
+             <div class="card-item bg-off-white border border-jet-black/10 rounded-xl p-6 shadow-lg transition-all duration-500 hover:shadow-2xl hover:border-sun-yellow hover:-translate-y-1">
+                <div class="text-sun-yellow mb-4 text-5xl flex justify-center">
+                <img src="GRAPHICS_2.JPG" alt="Graphics" class="card-img">
+                </div>
+                <h3 class="text-2xl font-semibold mb-3 text-center">Graphic Design</h3>
+                <p class="text-gray-700 text-center"> Graphic Design Services for film posters, branding, social media assets, and more. </p>
+                <a href="graphic_design_avail.html" class="mt-4 block text-center text-sun-yellow hover:text-yellow-600 font-medium transition duration-300">Avail Now &rarr;</a>
+            </div>
+        </div>
+    </section>
+
+   
+    <footer class="bg-jet-black text-off-white py-10 mt-12">
+        <div class="container mx-auto px-4 text-center text-sm">
+            <p>&copy; <span id="year"></span> EBC By Design. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

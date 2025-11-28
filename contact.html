@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EBC By Design - Contact</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-off-white text-jet-black font-sans">
+
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="LOGO.png" alt="Logo" class="navbar-logo">
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li> 
+            <li><a href="aboutme.html">About Me</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+ 
+<section id="contact-form" class="py-16 md:py-24">
+    <div class="container mx-auto px-4 max-w-4xl">
+        <h1 class="text-5xl md:text-6xl font-extrabold text-center mb-4 text-jet-black">
+            Get in Touch
+        </h1>
+        <p class="text-xl text-gray-600 text-center mb-12 max-w-2xl mx-auto">
+            Ready to start a project? Send me a message and let's discuss your artistic needs!
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-12 bg-white p-8 rounded-xl shadow-2xl">
+            
+            <div>
+                <h2 class="text-3xl font-bold mb-6">Contact Information</h2>
+                <div class="space-y-4 text-lg text-gray-700">
+                    <p><strong>Email:</strong> elijahcancino@gmail.com</p>
+                    <p><strong>Phone:</strong> +63 9xx XXX XXXX</p>
+                    <p><strong>Location:</strong> Metro Manila, Philippines</p>
+                    <p><strong>Follow Me:</strong></p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-jet-black hover:text-sun-yellow transition duration-300">Facebook</a>
+                        <a href="#" class="text-jet-black hover:text-sun-yellow transition duration-300">Instagram</a>
+                        <a href="#" class="text-jet-black hover:text-sun-yellow transition duration-300">Behance</a>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <form action="#" method="POST" class="space-y-6">
+                    <div>
+                        <label for="name" class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+                        <input type="text" id="name" name="name" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-sun-yellow focus:border-sun-yellow">
+                    </div>
+                    <div>
+                        <label for="email" class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+                        <input type="email" id="email" name="email" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-sun-yellow focus:border-sun-yellow">
+                    </div>
+                    <div>
+                        <label for="subject" class="block text-sm font-medium text-gray-700 mb-1">Subject</label>
+                        <input type="text" id="subject" name="subject" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-sun-yellow focus:border-sun-yellow">
+                    </div>
+                    <div>
+                        <label for="message" class="block text-sm font-medium text-gray-700 mb-1">Message</label>
+                        <textarea id="message" name="message" rows="4" required class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-sun-yellow focus:border-sun-yellow"></textarea>
+                    </div>
+                    <button type="submit" class="w-full px-6 py-3 bg-jet-black text-white font-semibold rounded-lg shadow-md hover:bg-gray-800 transition duration-300">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+ 
+<footer class="bg-jet-black text-off-white py-10 mt-12">
+    <div class="container mx-auto px-4 text-center text-sm">
+        <p>&copy; <span id="year"></span> EBC By Design. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

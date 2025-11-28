@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EBC By Design - Traditional Art Orders</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-off-white text-jet-black font-sans">
+
+<header>
+    <nav class="navbar">
+        <div class="logo">
+            <img src="LOGO.png" alt="Logo" class="navbar-logo">
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutme.html">About Me</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="pt-16 pb-8 bg-gray-100">
+    <div class="container mx-auto px-4 text-center">
+        <h1 class="text-5xl md:text-6xl font-extrabold mb-2 text-jet-black">
+            Traditional Art Commissions
+        </h1>
+        <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+            Charcoal, Graphite, or Paint on Canvas. Choose the perfect option for your custom piece.
+        </p>
+    </div>
+</section>
+
+<section id="head-only" class="py-12 md:py-16">
+    <div class="container mx-auto px-4 max-w-6xl">
+        <h2 class="text-4xl font-bold text-jet-black mb-8 text-center">Head Only</h2>
+        <div class="grid md:grid-cols-2 gap-8 items-center bg-white p-6 rounded-xl shadow-lg">
+            
+            <div>
+                <img src="TRAD_HEAD_SAMPLE.jpg" alt="Head Only Sample" class="service-image">
+            </div>
+            
+            <div class="space-y-4">
+                <p class="text-4xl font-extrabold text-sun-yellow">
+                    PHP 100 - 500
+                </p>
+                <p class="text-xl font-semibold">
+                    A detailed portrait focusing on the face and neck.
+                </p>
+                <p class="text-gray-700">
+                    Perfect for profiles, headshots, and detailed facial studies. Available in graphite or charcoal on high-quality paper. Canvas painting is available at a higher price tier.
+                </p>
+                <ul class="list-disc list-inside text-gray-600">
+                    <li>Mediums:Graphite, Charcoal, (Optional: Oil/Acrylic on Canvas)</li>
+                    <li>Delivery: High-resolution scan + Physical Shipping (cost extra)</li>
+                    <li>Ideal for:Gifts, social media profile pictures.</li>
+                </ul>
+                <a href="contact.html" class="inline-block mt-4 px-8 py-3 bg-jet-black text-off-white font-semibold rounded-lg shadow-xl hover:bg-gray-800 transition duration-300">
+                    Order Head Only Commission
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<hr class="mx-auto max-w-6xl border-gray-300">
+
+<section id="half-body" class="py-12 md:py-16">
+    <div class="container mx-auto px-4 max-w-6xl">
+        <h2 class="text-4xl font-bold text-jet-black mb-8 text-center">Half Body</h2>
+        <div class="grid md:grid-cols-2 gap-8 items-center bg-white p-6 rounded-xl shadow-lg">
+            
+            <div>
+                <img src="TRAD_HALF_SAMPLE.png" alt="Half Body Sample" class="service-image">
+            </div>
+            
+            <div class="space-y-4">
+                <p class="text-4xl font-extrabold text-sun-yellow">
+                    PHP 500 - 1000
+                </p>
+                <p class="text-xl font-semibold">
+                    A composition from the head down to the waist or hips, allowing for more pose and setting detail.
+                </p>
+                <p class="text-gray-700">
+                    This option provides a good balance between detailed portraiture and environmental storytelling. Often executed on larger paper sizes or medium-sized canvases.
+                </p>
+                <ul class="list-disc list-inside text-gray-600">
+                    <li>Mediums: Charcoal, Oil/Acrylic on Canvas</li>
+                    <li>Includes: Basic background elements</li>
+                    <li>Ideal for: Character concepts, full bust portraits.</li>
+                </ul>
+                <a href="contact.html" class="inline-block mt-4 px-8 py-3 bg-jet-black text-off-white font-semibold rounded-lg shadow-xl hover:bg-gray-800 transition duration-300">
+                    Order Half Body Commission
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<hr class="mx-auto max-w-6xl border-gray-300">
+
+
+
+
+<footer class="bg-jet-black text-off-white py-10 mt-12">
+    <div class="container mx-auto px-4 text-center text-sm">
+        <p>&copy; <span id="year"></span> EBC By Design. All rights reserved.</p>
+    </div>
+</footer>
+
+<script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

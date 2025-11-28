@@ -1,0 +1,88 @@
+
+        body {
+            font-family: 'Inter', 'sans-serif';
+            line-height: 1.6;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+
+        .navbar {
+            background-color: #333;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5em;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar-logo {
+            height: 50px; 
+            margin-right: 10px;
+        }
+
+        .nav-links {
+            list-style: none;
+            display: flex;
+        }
+
+        .nav-links li {
+            margin-left: 20px;
+        }
+
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 15px;
+            transition: background-color 0.3s;
+            border-radius: 5px;
+        }
+
+        .nav-links a:hover {
+            background-color: #575757;
+        }
+        
+
+        .hero-image {
+            width: 250px; 
+            height: 250px; 
+            object-fit: cover;
+            border-radius: 50%; 
+            border: 5px solid #ffc107; 
+            margin-bottom: 20px;
+        }
+        
+
+        .carousel-item img {
+            height: 350px; 
+            object-fit: cover;
+            border-radius: 0.75rem;
+        }
+        
+        .skill-container {
+            border: 1px solid rgba(0, 0, 0, 0.1);
+            border-radius: 0.75rem;
+            padding: 1.5rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            background-color: #ffffff;
+        }
+
+        .bg-jet-black { background-color: #1a1a1a; }
+        .text-off-white { color: #f8f8f8; }
+        .bg-sun-yellow { background-color: #ffc107; }
+        .text-sun-yellow { color: #ffc107; }
+
+        .service-image {
+            width: 100%;
+            height: 300px; 
+            object-fit: cover;
+        }
